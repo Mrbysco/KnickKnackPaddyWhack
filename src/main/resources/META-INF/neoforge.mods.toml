@@ -1,0 +1,29 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+issueTrackerURL="https://github.com/Mrbysco/KnickKnackPaddyWhack/issues"
+license="MIT"
+
+[[mods]]
+modId="knick_knack_paddy_whack"
+version="${file.jarVersion}"
+displayName="Knick Knack Paddy Whack"
+displayURL="https://www.curseforge.com/minecraft/mc-mods/knick-knack-paddy-whack"
+authors="Mrbysco"
+description='''
+Give a dog a bone
+'''
+credits="NekoMaster1000"
+[[dependencies.knick_knack_paddy_whack]]
+modId="minecraft"
+type="required"
+versionRange="[1.21,1.22)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.knick_knack_paddy_whack]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.1,)"
+ordering="NONE"
+side="BOTH"
+[[mixins]]
+config="knick_knack_paddy_whack.mixins.json"
